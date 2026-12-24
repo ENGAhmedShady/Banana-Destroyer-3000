@@ -1,6 +1,6 @@
 # Bill of Materials & Engineering Calculations — Banana Destroyer 3000
 
-Full hardware breakdown extracted from Team Banana's 2nd-place technical report ([view on Canva](https://canva.link/z5jjr5mrj1cd1vu)).
+Full hardware breakdown extracted from Team Banana's technical report ([view on Canva](https://canva.link/z5jjr5mrj1cd1vu)).
 
 ## 1. Bill of Materials (BOM)
 
