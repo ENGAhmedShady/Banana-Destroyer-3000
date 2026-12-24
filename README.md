@@ -40,13 +40,16 @@
 | :--- | :--- |
 | **Weight Class** | 3 kg Autonomous Sumo |
 | **Footprint / Height** | ~198 × 200 × 140 mm *(within 200 × 200 mm limit)* |
-| **Chassis Material** | 7075 Aluminum (SolidWorks CAD, 30° front scoop wedge) |
+| **Chassis Material** | 7075 Aluminum (SolidWorks CAD, 30° front scoop wedge — `1,500 EGP`) |
+| **Controller** | **Arduino Uno** *(switched in for competition after the original ESP32 DIP-30 burned out)* |
 | **Drivetrain** | 4× `25GA370` 12V 250 RPM DC Metal-Gear Motors (3.5 kg·cm stall torque) + 4× 65 mm high-traction rubber tires & brass hex couplings |
 | **Motor Drivers** | 2× `L298N` Dual H-Bridge Motor Driver Modules |
 | **Opponent Detection** | 3× `HC-SR04` Ultrasonic Sensors (Front, Left, Right — 50 cm search range, 20 cm full-speed attack boost) |
 | **Edge Detection** | 4× `TCRT5000` IR Line Sensors (highest-priority ring boundary avoidance) |
 | **Power & Protection** | 12.6V `1500 mAh` 18650 Li-ion Pack + `20A BMS` + 20 mm Master Rocker Switch + `LM2596` 12V→5V Buck Converter (~18 min runtime) |
-| **Total BOM Cost** | **3,352.50 EGP** across 41 parts *(287.00 EGP saved via sourcing optimization — see [`docs/BOM.md`](./docs/BOM.md))* |
+| **Total Build Cost** | **4,852.50 EGP** (`3,352.50 EGP` electronics & drivetrain + `1,500.00 EGP` aluminum body; `287.00 EGP` saved — see [`docs/BOM.md`](./docs/BOM.md)) |
+
+> **Field Engineering Note:** Although the initial report and BOM were designed around an ESP32 DIP-30, the ESP32 burned out prior to competition. Team Banana rapidly migrated the wiring and control logic to an **Arduino Uno** (visible in the internal wiring photo above) and went on to take **1st Place Overall (557.55 pts)**.
 
 ---
 
