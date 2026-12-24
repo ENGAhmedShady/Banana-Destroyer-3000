@@ -4,15 +4,19 @@ Full hardware breakdown extracted from Team Banana's 2nd-place technical report 
 
 ## 1. Bill of Materials (BOM)
 
-- **Total Parts:** 41 items (17 line items)
-- **Total Spend:** `3,352.50 EGP`
+- **Total Parts:** 42 items (18 line items)
+- **Electronics & Drivetrain Subtotal:** `3,352.50 EGP`
+- **7075 Aluminum Chassis / Body:** `1,500.00 EGP` *(added here for completeness; omitted from the printed Canva report)*
+- **True Total Build Cost:** **`4,852.50 EGP`**
 - **Total Cost Savings:** `287.00 EGP` (sourced across Makers Electronics, 3D Smart, Ampere Electronics, HD Electronics, Lampatronics, and local suppliers)
+- **Controller Note:** Originally designed around an ESP32 DIP-30 (listed in the BOM below), which burned out before competition—we swapped in an **Arduino Uno** for the actual competition build and won 1st Place.
 
 | Component | Function | Qty | Unit (EGP) | Total (EGP) | Savings (EGP) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
+| 7075 Aluminum Chassis / Body | 30° wedge frame & armor fabrication *(added post-report)* | 1 | 1,500.00 | 1,500.00 | 0.00 |
 | 25GA370 DC Gear Motor (12V, 250 RPM) | High-torque 4WD drivetrain | 4 | 250.00 | 1,000.00 | 0.00 |
 | Robot Tires (65 mm High-Traction Rubber) | Arena traction & grip | 4 | 120.00 | 480.00 | 0.00 |
-| ESP32 DIP-30 Development Board (CP2102) | Main controller & communications | 1 | 340.00 | 340.00 | 210.00 |
+| ESP32 DIP-30 *(swapped to **Arduino Uno** for competition after ESP32 burnout)* | Main controller | 1 | 340.00 | 340.00 | 210.00 |
 | Li-ion Battery Pack (12V 1500 mAh, 18650 + 20A BMS) | Primary high-current power supply | 1 | 320.00 | 320.00 | 0.00 |
 | Brass Hex Couplings | Motor shaft-to-wheel coupling | 4 | 65.00 | 250.00 | 0.00 |
 | Lithium Battery Charger Adapter (12.6V 2A) | Pack recharging & conditioning | 1 | 185.00 | 185.00 | 0.00 |
@@ -27,7 +31,7 @@ Full hardware breakdown extracted from Team Banana's 2nd-place technical report 
 | Jumper Wires (F-F, 20 cm, 10-Pin) | Board-to-board signal routing | 2 | 8.25 | 16.50 | 3.50 |
 | Micro USB Cable (30 cm) | Firmware upload & debugging | 1 | 15.00 | 15.00 | 10.00 |
 | 3-Pin Master Rocker Switch (20 mm) | Main power cutoff / emergency switch | 1 | 12.00 | 12.00 | 0.00 |
-| **Total** | **41 items** *(chassis: 7075 Aluminum)* | **41** | — | **3,352.50** | **287.00** |
+| **Total** | **42 items (Full Build incl. 7075 Aluminum Body)** | **42** | — | **4,852.50** | **287.00** |
 
 ---
 
@@ -37,7 +41,7 @@ Full hardware breakdown extracted from Team Banana's 2nd-place technical report 
 | :--- | :---: | :---: | :---: |
 | 4× 25GA370 DC Gear Motors | 12 V | 0.25 A each | 1.2 A each |
 | 2× L298N Motor Drivers | 12 V | 36 mA each | 2 A / channel |
-| Main Microcontroller Board | 5 V (via LM2596) | 80 mA | 240 mA |
+| Main Microcontroller (Arduino Uno — competition build; originally ESP32) | 5 V (via LM2596) | ~80 mA | ~240 mA |
 | 3× HC-SR04 Ultrasonic Sensors | 5 V | 15 mA each | 15 mA each |
 | 4× TCRT5000 IR Sensors | 5 V | 15 mA each | 20 mA each |
 
