@@ -1,16 +1,15 @@
 # 🤖 Banana Destroyer 3000 — 3kg Autonomous Sumo Robot
 
-> 🥇 **1st Place Overall (557.55 pts)** · 🥈 **2nd Place Technical Report** — *EndGame Sumo Robot Competition* *(Team Banana)*
+> 🥇 **1st Place** — *EndGame Sumo Robot Competition* *(Team Banana)*
 
 [![Category](https://img.shields.io/badge/Category-3kg%20Autonomous%20Sumo-0EA5E9?style=for-the-badge)](#specifications)
-[![Result](https://img.shields.io/badge/Result-1st%20Place%20(557.55%20pts)-F59E0B?style=for-the-badge)](#competition-result)
-[![Technical Report](https://img.shields.io/badge/Technical%20Report-2nd%20Place%20(Canva)-22C55E?style=for-the-badge)](https://canva.link/z5jjr5mrj1cd1vu)
+[![Result](https://img.shields.io/badge/Result-1st%20Place-F59E0B?style=for-the-badge)](#competition-result)
 
 ---
 
 ## Overview
 
-**Banana Destroyer 3000** is a **3 kg autonomous Sumo Robot** engineered by **Team Banana** (Zagazig University) for the **EndGame Sumo Robot Competition**. Built around a rigid **7075 Aluminum 30° wedge chassis** modeled in SolidWorks, a high-torque 4WD drivetrain, multi-directional ultrasonic opponent tracking, and fail-safe IR boundary avoidance, the robot took **1st Place Overall (557.55 pts)** and earned **2nd Place for Technical Documentation** among all competing teams.
+**Banana Destroyer 3000** is a **3 kg autonomous Sumo Robot** engineered by **Team Banana** (Zagazig University) for the **EndGame Sumo Robot Competition**. Built around a rigid **7075 Aluminum 30° wedge chassis** modeled in SolidWorks, a high-torque 4WD drivetrain, multi-directional ultrasonic opponent tracking, and fail-safe IR boundary avoidance, the robot won **1st Place**.
 
 📄 **[Read the Full 18-Page Technical Report on Canva →](https://canva.link/z5jjr5mrj1cd1vu)**  
 🎬 **[Watch the Robot Demo Video →](./assets/robot-demo.mp4)** *(raw MP4 in `assets/robot-demo.mp4`)*
@@ -49,7 +48,7 @@
 | **Power & Protection** | 12.6V `1500 mAh` 18650 Li-ion Pack + `20A BMS` + 20 mm Master Rocker Switch + `LM2596` 12V→5V Buck Converter (~18 min runtime) |
 | **Total Build Cost** | **4,852.50 EGP** (`3,352.50 EGP` electronics & drivetrain + `1,500.00 EGP` aluminum body; `287.00 EGP` saved — see [`docs/BOM.md`](./docs/BOM.md)) |
 
-> **Field Engineering Note:** Although the initial report and BOM were designed around an ESP32 DIP-30, the ESP32 burned out prior to competition. Team Banana rapidly migrated the wiring and control logic to an **Arduino Uno** (visible in the internal wiring photo above) and went on to take **1st Place Overall (557.55 pts)**.
+> **Field Engineering Note:** Although the initial report and BOM were designed around an ESP32 DIP-30, the ESP32 burned out prior to competition. Team Banana rapidly migrated the wiring and control logic to an **Arduino Uno** (visible in the internal wiring photo above) and went on to win **1st Place**.
 
 ---
 
