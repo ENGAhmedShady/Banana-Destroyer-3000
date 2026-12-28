@@ -4,6 +4,9 @@
 
 [![Category](https://img.shields.io/badge/Category-3kg%20Autonomous%20Sumo-0EA5E9?style=for-the-badge)](#specifications)
 [![Result](https://img.shields.io/badge/Result-1st%20Place-F59E0B?style=for-the-badge)](#competition-result)
+[![Chassis](https://img.shields.io/badge/Chassis-7075%20Aluminum-1E293B?style=for-the-badge)](#specifications)
+[![Controller](https://img.shields.io/badge/Controller-Arduino%20Uno-00979D?style=for-the-badge&logo=arduino&logoColor=white)](#specifications)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](./LICENSE)
 
 ---
 
